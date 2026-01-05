@@ -1,0 +1,15 @@
+gradio
+faster-whisper
+opencv-python
+pillow
+numpy
+requests
+yt-dlp
+ddgs
+trafilatura
+transformers
+torch
+openai
+c2pa-python
+python-dotenv
+torchvision
